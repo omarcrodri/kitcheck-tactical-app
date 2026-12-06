@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://kitchecktactical.com/og-image.png" />
     <link rel="manifest" href="https://kitchecktactical.com/manifest.webmanifest" />
     <link rel="icon" href="https://kitchecktactical.com/icons/icon-192.png" type="image/png" />
-    <link rel="stylesheet" href="../assets/index-D5KFmSs7.css" />
+    <link rel="stylesheet" href="../assets/index-D5bmVTWM.css" />
     <script>
 (function () {
   var key = 'kitcheck-theme';
@@ -70,9 +70,10 @@
       <main id="content">
         <h1>About</h1>
         <p>KitCheck Tactical is a loadout builder that runs in your browser. You lay out a kit, mark what you already own, and see which slots are still open. A short tour walks through the builder. Finish returns you to the kit, and Exit or Escape leaves at any step. After you leave, the tour stays off until you replay it.</p>
-        <p>Setup asks you to choose Civilian shooter, Prepper, or Military. A military profile can also mark gear as issued. The kit, the profile, and the photos you add stay on this device.</p>
+        <p>Setup asks you to choose Civilian shooter, Prepper, or Military. A military profile can also mark gear as issued. Kits stay on this device unless you sign in, which saves them to your account. The profile and the photos you add stay on this device.</p>
         <h2>How we earn</h2>
         <p>We may earn a commission from some links at no extra cost to you. Store screens in the app say: We may earn a commission when you buy through links.</p>
+        <p>Every page loads a commission-network script from www.anrdoezrs.net. The commission network may record page views and may set identifiers. That script may also contact www.yceml.net, and it sends the page view to www.qksrv.net.</p>
         <p>The price file shipped with the app is labeled example data. Its links point at example.com. They are not a live store, and the app does not add a fee of its own.</p>
         <h2>Firearms and ammunition</h2>
         <p>The app does not sell firearms or ammunition. A buy link or a store page opens another site. For a gun, ammunition, a frame, or a receiver, that link stays hidden until the age saved on this device meets the dealer minimum the app uses for your state.</p>
@@ -81,17 +82,19 @@
         <h2>Contact</h2>
         <p>Questions go to support@kitchecktactical.com. The support form in the app opens your email app with the kind of note, the app version, the current loadout id, a reply address if you type one, and your message. Nothing is sent until you send that email.</p>
         <nav aria-label="Write to support"><ul><li><a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></li></ul></nav>
-        <p>Product photos © their makers, shown to identify the product.</p>
-        <p>Brand names are trademarks of their owners. KitCheck Tactical isn't affiliated with or endorsed by them.</p>
+        <p>Product names and descriptions are used for identification only. All product images (if shown) are © their respective makers and displayed solely to identify the item.</p>
+        <p>Brand names are trademarks of their owners. KitCheck Tactical is not affiliated with, endorsed by, or sponsored by any of these brands.</p>
+        <p>We may earn a commission when you buy through links.</p>
         <p>Rights concerns: <a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></p>
         <p>© 2026 KitCheck Tactical</p>
-        <nav aria-label="Also on this site"><ul><li><a href="../privacy/">Privacy</a></li><li><a href="../guides/72-hour-bag/">72-hour bag</a></li><li><a href="../guides/truck-kit/">Truck kit</a></li><li><a href="../guides/range-bag/">Range bag</a></li></ul></nav>
+        <nav aria-label="Also on this site"><ul><li><a href="../privacy/">Privacy</a></li><li><a href="../guides/72-hour-bag/">72-hour bag</a></li><li><a href="../guides/truck-kit/">Truck kit</a></li><li><a href="../guides/range-bag/">Range bag</a></li><li><a href="../guides/72-hour-civilian-kit/">72-hour civilian kit</a></li><li><a href="../guides/vehicle-get-home-bag/">Vehicle get-home bag</a></li></ul></nav>
       </main>
       <footer class="site-footer">
-        <nav aria-label="Guides and policies"><a href="./" aria-current="page">About</a><a href="../privacy/">Privacy</a><a href="../guides/72-hour-bag/">72-hour bag</a><a href="../guides/truck-kit/">Truck kit</a><a href="../guides/range-bag/">Range bag</a></nav>
+        <nav aria-label="Guides and policies"><a href="./" aria-current="page">About</a><a href="../privacy/">Privacy</a><a href="../guides/72-hour-bag/">72-hour bag</a><a href="../guides/truck-kit/">Truck kit</a><a href="../guides/range-bag/">Range bag</a><a href="../guides/72-hour-civilian-kit/">72-hour civilian kit</a><a href="../guides/vehicle-get-home-bag/">Vehicle get-home bag</a></nav>
         <div class="rights">
-          <p>Product photos © their makers, shown to identify the product.</p>
-          <p>Brand names are trademarks of their owners. KitCheck Tactical isn't affiliated with or endorsed by them.</p>
+          <p>Product names and descriptions are used for identification only. All product images (if shown) are © their respective makers and displayed solely to identify the item.</p>
+          <p>Brand names are trademarks of their owners. KitCheck Tactical is not affiliated with, endorsed by, or sponsored by any of these brands.</p>
+          <p>We may earn a commission when you buy through links.</p>
           <p>Rights concerns: <a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></p>
           <p>© 2026 KitCheck Tactical</p>
         </div>
@@ -99,13 +102,16 @@
     </div>
     <script>
 (function () {
-  if (!('serviceWorker' in navigator)) return;
-  var href = document.documentElement.getAttribute('data-sw');
-  if (!href) return;
-  window.addEventListener('load', function () {
+  function register() {
+    if (!('serviceWorker' in navigator)) return;
+    var href = document.documentElement.getAttribute('data-sw');
+    if (!href) return;
     navigator.serviceWorker.register(new URL(href, document.baseURI).href);
-  });
+  }
+  if ('requestIdleCallback' in window) window.requestIdleCallback(register);
+  else window.addEventListener('load', register);
 })();
 </script>
+    <script src="https://www.anrdoezrs.net/am/101944738/include/joined/impressions/page/am.js"></script>
   </body>
 </html>

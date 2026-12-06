@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-sw="../../sw.js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171A1C" />
+    <title>Vehicle get-home bag · KitCheck Tactical</title>
+    <meta name="description" content="A vehicle get-home bag for the walk if the vehicle stops, with a pack, water, and clothing from the catalog." />
+    <link rel="canonical" href="https://kitchecktactical.com/guides/vehicle-get-home-bag/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KitCheck Tactical" />
+    <meta property="og:title" content="Vehicle get-home bag · KitCheck Tactical" />
+    <meta property="og:description" content="A vehicle get-home bag for the walk if the vehicle stops, with a pack, water, and clothing from the catalog." />
+    <meta property="og:url" content="https://kitchecktactical.com/guides/vehicle-get-home-bag/" />
+    <meta property="og:image" content="https://kitchecktactical.com/og-image.png" />
+    <meta property="og:image:alt" content="KitCheck Tactical loadout builder with a full loadout" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://kitchecktactical.com/og-image.png" />
+    <link rel="manifest" href="https://kitchecktactical.com/manifest.webmanifest" />
+    <link rel="icon" href="https://kitchecktactical.com/icons/icon-192.png" type="image/png" />
+    <link rel="stylesheet" href="../../assets/index-D5bmVTWM.css" />
+    <script>
+(function () {
+  var key = 'kitcheck-theme';
+  var theme = 'dark';
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark' || saved === 'system') theme = saved;
+  } catch (e) {}
+  function resolved() {
+    if (theme === 'system') return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    return theme === 'light' ? 'light' : 'dark';
+  }
+  function paint() {
+    var mode = resolved();
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.dataset.resolved = mode;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', mode === 'light' ? '#F4F2EE' : '#171A1C');
+    var button = document.getElementById('theme-toggle');
+    if (button) button.textContent = theme === 'system' ? 'Theme: system' : 'Theme: ' + mode;
+  }
+  paint();
+  window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () {
+    if (theme === 'system') paint();
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    paint();
+    var button = document.getElementById('theme-toggle');
+    if (!button) return;
+    button.addEventListener('click', function () {
+      theme = theme === 'dark' ? 'light' : theme === 'light' ? 'system' : 'dark';
+      try { localStorage.setItem(key, theme); } catch (e) {}
+      paint();
+    });
+  });
+})();
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="shell doc">
+      <header class="top">
+        <a class="doc-brand" href="../../">KitCheck Tactical</a>
+        <button type="button" id="theme-toggle">Theme: dark</button>
+      </header>
+      <main id="content">
+        <h1>Vehicle get-home bag</h1>
+        <p>A vehicle get-home bag stays in the vehicle so you can walk if the vehicle stops. It is the bag you carry. The truck kit page covers weather, a breakdown, and the vehicle itself.</p>
+        <p>This list is a pack, water, clothing, and a compact medical kit. It does not add a firearm, a plate carrier, a chest rig, or soft armor. A parked vehicle is a poor place to leave a firearm. Follow the law where you park, and keep dangerous items out of reach.</p>
+        <h2>The walk</h2>
+        <ul><li><strong>A pack you can carry the whole way</strong><span class="why">If the vehicle stops, this bag leaves with you. The list fills an empty pack slot from the catalog.</span></li><li><strong>Boots, work gloves, and eye protection</strong><span class="why">The shoes you drove in may not be the shoes you can walk in. The list fills these slots when they are empty.</span></li><li><strong>A shell layer and a warm hat</strong><span class="why">The cab is shelter only while you are in it. The list uses a shell and a beanie from the catalog.</span></li></ul>
+        <h2>Water and a small kit</h2>
+        <ul><li><strong>Drinking water and a shelf-stable snack</strong><span class="why">Heat and cold in a cab ruin food. Rotate what you store there. The list fills an empty hydration slot with a bottle from the catalog.</span></li><li><strong>A compact kit for bleeding, and medicines you already take</strong><span class="why">Cuts and a missed dose are the usual problems. The list fills an empty med-kit slot from the catalog.</span></li><li><strong>A flashlight and a way to be seen</strong><span class="why">A bright cloth helps other drivers see you if you are still near the road.</span></li></ul>
+        <h2>Paper</h2>
+        <ul><li><strong>A map, a pen, and a little cash</strong><span class="why">Useful when the phone is dead or the card reader is down.</span></li><li><strong>A copy of identification and a phone cable</strong><span class="why">Keep them where you can reach them without unpacking the whole bag.</span></li></ul>
+        <p>A snack, a map, and a flashlight are not slots in the builder. The button fills empty slots from the catalog. Names on the list identify those records.</p>
+        <h2>Build it in the app</h2>
+        <p>A pack, water, clothing, and a compact medical kit for the walk if you leave the vehicle. No firearm.</p>
+        <p>The button opens the builder and fills empty slots from this list. A slot you already filled stays as it is. These are catalog records you can swap.</p>
+        <p><a class="btn-primary build-link" href="../../?kit=get-home">Build this kit</a></p>
+        <ul><li><strong>Headwear: Outdoor Research Alpine Onset Merino 150 Beanie</strong></li><li><strong>Eyewear: ESS CDI MAX (Black)</strong></li><li><strong>Face cover: Condor Outdoor Reversible Gaiter</strong></li><li><strong>Gloves: 5.11 Tactical High Abrasion 2.0 Glove</strong></li><li><strong>Hydration: Nalgene 32oz Wide Mouth Bottle</strong></li><li><strong>Med kit: Dark Angel Medical Emergency Bleeding Control Kit</strong></li><li><strong>Backpack: Mystery Ranch ASAP 20</strong></li><li><strong>Clothing/camo: Vertx RECON Shell Pants</strong></li><li><strong>Boots: Rocky Heritage 32 USA-Made Work Boot</strong></li></ul>
+        <nav aria-label="Other lists"><ul><li><a href="../72-hour-bag/">72-hour bag</a></li><li><a href="../truck-kit/">Truck kit</a></li><li><a href="../range-bag/">Range bag</a></li><li><a href="../72-hour-civilian-kit/">72-hour civilian kit</a></li></ul></nav>
+      </main>
+      <footer class="site-footer">
+        <nav aria-label="Guides and policies"><a href="../../about/">About</a><a href="../../privacy/">Privacy</a><a href="../72-hour-bag/">72-hour bag</a><a href="../truck-kit/">Truck kit</a><a href="../range-bag/">Range bag</a><a href="../72-hour-civilian-kit/">72-hour civilian kit</a><a href="./" aria-current="page">Vehicle get-home bag</a></nav>
+        <div class="rights">
+          <p>Product names and descriptions are used for identification only. All product images (if shown) are © their respective makers and displayed solely to identify the item.</p>
+          <p>Brand names are trademarks of their owners. KitCheck Tactical is not affiliated with, endorsed by, or sponsored by any of these brands.</p>
+          <p>We may earn a commission when you buy through links.</p>
+          <p>Rights concerns: <a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></p>
+          <p>© 2026 KitCheck Tactical</p>
+        </div>
+      </footer>
+    </div>
+    <script>
+(function () {
+  function register() {
+    if (!('serviceWorker' in navigator)) return;
+    var href = document.documentElement.getAttribute('data-sw');
+    if (!href) return;
+    navigator.serviceWorker.register(new URL(href, document.baseURI).href);
+  }
+  if ('requestIdleCallback' in window) window.requestIdleCallback(register);
+  else window.addEventListener('load', register);
+})();
+</script>
+    <script src="https://www.anrdoezrs.net/am/101944738/include/joined/impressions/page/am.js"></script>
+  </body>
+</html>

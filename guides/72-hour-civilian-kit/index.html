@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-sw="../../sw.js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171A1C" />
+    <title>72-hour civilian kit · KitCheck Tactical</title>
+    <meta name="description" content="A three-day civilian kit for water, clothing, and a first-aid kit, using catalog names only." />
+    <link rel="canonical" href="https://kitchecktactical.com/guides/72-hour-civilian-kit/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KitCheck Tactical" />
+    <meta property="og:title" content="72-hour civilian kit · KitCheck Tactical" />
+    <meta property="og:description" content="A three-day civilian kit for water, clothing, and a first-aid kit, using catalog names only." />
+    <meta property="og:url" content="https://kitchecktactical.com/guides/72-hour-civilian-kit/" />
+    <meta property="og:image" content="https://kitchecktactical.com/og-image.png" />
+    <meta property="og:image:alt" content="KitCheck Tactical loadout builder with a full loadout" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://kitchecktactical.com/og-image.png" />
+    <link rel="manifest" href="https://kitchecktactical.com/manifest.webmanifest" />
+    <link rel="icon" href="https://kitchecktactical.com/icons/icon-192.png" type="image/png" />
+    <link rel="stylesheet" href="../../assets/index-D5bmVTWM.css" />
+    <script>
+(function () {
+  var key = 'kitcheck-theme';
+  var theme = 'dark';
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark' || saved === 'system') theme = saved;
+  } catch (e) {}
+  function resolved() {
+    if (theme === 'system') return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    return theme === 'light' ? 'light' : 'dark';
+  }
+  function paint() {
+    var mode = resolved();
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.dataset.resolved = mode;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', mode === 'light' ? '#F4F2EE' : '#171A1C');
+    var button = document.getElementById('theme-toggle');
+    if (button) button.textContent = theme === 'system' ? 'Theme: system' : 'Theme: ' + mode;
+  }
+  paint();
+  window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () {
+    if (theme === 'system') paint();
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    paint();
+    var button = document.getElementById('theme-toggle');
+    if (!button) return;
+    button.addEventListener('click', function () {
+      theme = theme === 'dark' ? 'light' : theme === 'light' ? 'system' : 'dark';
+      try { localStorage.setItem(key, theme); } catch (e) {}
+      paint();
+    });
+  });
+})();
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="shell doc">
+      <header class="top">
+        <a class="doc-brand" href="../../">KitCheck Tactical</a>
+        <button type="button" id="theme-toggle">Theme: dark</button>
+      </header>
+      <main id="content">
+        <h1>72-hour civilian kit</h1>
+        <p>A 72-hour civilian kit is a pack for about three days at home or away from it. Pack for the people who would carry it and for the weather where you live. Swap anything that does not fit the household.</p>
+        <p>This list is water, food, clothing, and a first-aid kit. It does not add a firearm, a plate carrier, a chest rig, or soft armor.</p>
+        <h2>Water</h2>
+        <ul><li><strong>Drinking water</strong><span class="why">Plan on roughly a gallon per person per day, and more in heat. Carry some of it, and leave room to refill.</span></li><li><strong>A way to treat more water</strong><span class="why">The water you start with runs out. The list fills an empty hydration slot with a purifier from the catalog.</span></li></ul>
+        <h2>Food</h2>
+        <ul><li><strong>Ready-to-eat food for three days</strong><span class="why">Choose food you can eat if you cannot cook. A stove is useful and is one more thing to fuel.</span></li><li><strong>A way to open and eat it</strong><span class="why">A simple utensil and a bag for trash. Hunger is easier to manage when the meal is not a project.</span></li></ul>
+        <h2>Clothing</h2>
+        <ul><li><strong>A warm hat, pants, and a rain layer</strong><span class="why">Weather stops people before the food does. The list fills empty hat and clothing slots from the catalog.</span></li><li><strong>Gloves and boots you can walk in</strong><span class="why">Blisters and cold hands end a walk early. The list fills those slots when they are empty.</span></li><li><strong>A compact emergency blanket or a small tarp</strong><span class="why">A dry place to sit matters at night.</span></li></ul>
+        <h2>Light, paper, and health</h2>
+        <ul><li><strong>A headlamp and spare power</strong><span class="why">Hands stay free after dark. Bring spare batteries or a way to recharge.</span></li><li><strong>A paper map, copies of identification, and a little cash</strong><span class="why">A dead phone is not a route. Small bills are easier to use when a card reader is down.</span></li><li><strong>Medicines you already take, and a first-aid kit</strong><span class="why">Bring at least three days of medicine. The list fills an empty med-kit slot from the catalog.</span></li></ul>
+        <p>Water, food, a paper map, and a headlamp are not all slots in the builder. The button fills the slots the app does have, and only when that slot is empty. Names on the list identify catalog records.</p>
+        <h2>Build it in the app</h2>
+        <p>A pack, water treatment, clothing, and a first-aid kit for about three days. No firearm.</p>
+        <p>The button opens the builder and fills empty slots from this list. A slot you already filled stays as it is. These are catalog records you can swap.</p>
+        <p><a class="btn-primary build-link" href="../../?kit=civilian">Build this kit</a></p>
+        <ul><li><strong>Headwear: Outdoor Research Polartec 200 Beanie</strong></li><li><strong>Eyewear: ESS Crowbar Polarized</strong></li><li><strong>Face cover: 5.11 Tactical Halo Neck Gaiter</strong></li><li><strong>Gloves: Mechanix M-Pact, coyote</strong></li><li><strong>Hydration: GRAYL 24oz GeoPress® Purifier - Orange Camo</strong></li><li><strong>Med kit: MyMedic MyFAK™</strong></li><li><strong>Backpack: 5.11 Tactical RUSH 72 2.0 Backpack 55L</strong></li><li><strong>Belt: Blue Alpha Low Profile EDC Belt</strong></li><li><strong>Clothing/camo: 5.11 Tactical Taclite Pro Pants</strong></li><li><strong>Boots: Rocky Forester Waterproof Outdoor Boot</strong></li></ul>
+        <nav aria-label="Other lists"><ul><li><a href="../72-hour-bag/">72-hour bag</a></li><li><a href="../truck-kit/">Truck kit</a></li><li><a href="../range-bag/">Range bag</a></li><li><a href="../vehicle-get-home-bag/">Vehicle get-home bag</a></li></ul></nav>
+      </main>
+      <footer class="site-footer">
+        <nav aria-label="Guides and policies"><a href="../../about/">About</a><a href="../../privacy/">Privacy</a><a href="../72-hour-bag/">72-hour bag</a><a href="../truck-kit/">Truck kit</a><a href="../range-bag/">Range bag</a><a href="./" aria-current="page">72-hour civilian kit</a><a href="../vehicle-get-home-bag/">Vehicle get-home bag</a></nav>
+        <div class="rights">
+          <p>Product names and descriptions are used for identification only. All product images (if shown) are © their respective makers and displayed solely to identify the item.</p>
+          <p>Brand names are trademarks of their owners. KitCheck Tactical is not affiliated with, endorsed by, or sponsored by any of these brands.</p>
+          <p>We may earn a commission when you buy through links.</p>
+          <p>Rights concerns: <a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></p>
+          <p>© 2026 KitCheck Tactical</p>
+        </div>
+      </footer>
+    </div>
+    <script>
+(function () {
+  function register() {
+    if (!('serviceWorker' in navigator)) return;
+    var href = document.documentElement.getAttribute('data-sw');
+    if (!href) return;
+    navigator.serviceWorker.register(new URL(href, document.baseURI).href);
+  }
+  if ('requestIdleCallback' in window) window.requestIdleCallback(register);
+  else window.addEventListener('load', register);
+})();
+</script>
+    <script src="https://www.anrdoezrs.net/am/101944738/include/joined/impressions/page/am.js"></script>
+  </body>
+</html>

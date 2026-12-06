@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://kitchecktactical.com/og-image.png" />
     <link rel="manifest" href="https://kitchecktactical.com/manifest.webmanifest" />
     <link rel="icon" href="https://kitchecktactical.com/icons/icon-192.png" type="image/png" />
-    <link rel="stylesheet" href="../assets/index-D5KFmSs7.css" />
+    <link rel="stylesheet" href="../assets/index-D5bmVTWM.css" />
     <script>
 (function () {
   var key = 'kitcheck-theme';
@@ -71,32 +71,33 @@
         <h1>Privacy</h1>
         <p class="note">This is a plain-language summary, not legal advice.</p>
         <p>Effective date: November 25, 2026.</p>
-        <p>There is no account. The app does not upload your profile, loadouts, or library to a server it runs.</p>
+        <p>An account is optional. Without one, the kit and the profile stay on this device. Signing in saves your full kits to your account, including names, items, notes, owned and packed status, and gun builds. An account also stores your email address, your last sign-in time, and your daily chat question count.</p>
         <h2>On this device</h2>
         <p>An IndexedDB database named kitcheck holds four stores. Profile stores your state, ZIP, body, user type, whether gear is issued, age, the age gate derived from that age, units, theme, height, weight, and size notes for helmet, plate, belt, boot, and glove. Loadouts store the kit name, slots, part builds, mod presets, weight budget, owned marks, and bag assignments. Library stores items you add, including a tag, a price you typed, fit notes, and a photo if you attached one. Reminders store a name, a kind, and a date you typed.</p>
         <p>localStorage holds the theme, the cart, the figure background, prices you have already seen, a demo flag, a timeline of items you marked owned, whether the tour is on, the tradeoff slider, whether you dismissed starter kits, and the checked rows of a kit checklist.</p>
         <p>The service worker can keep app files in the browser cache so a page you have loaded can open offline. Product photos from other sites can be cached too, when the image is under 1 megabyte, up to 200 images.</p>
         <p>You can download a JSON file of the profile, loadouts, library, and reminders, or import one. That file goes where you save it. You can also clear the on-device data from the profile screen.</p>
         <h2>What is sent</h2>
-        <p>Opening the app requests its own files, including the example price file, from the same site that served the page. Those requests stay on that site.</p>
+        <p>Opening the app requests its own files, including the example price file, from the same site that served the page. Those requests stay on that site. Signing in saves your full kits to your account, including names, items, notes, owned and packed status, and gun builds. An account also stores your email address, your last sign-in time, and your daily chat question count. Chat sends the question you type, your state and user type, and the kit names and item ids on this device. ZIP, age, photos, and prices you paid are not part of that chat request.</p>
         <p>Build assist is off unless the site was built with an address for it. In this project that address is empty, so the button is hidden and the app does not contact a build-assist server. If a build turns it on, Ask sends the words you typed and catalog rows (an id, a name, a price, and a weight) to that address.</p>
-        <p>Share puts the loadout in the link’s hash on this device: the name, preset, slots, part builds, weight budget, and any hand-entered item name and fit notes. Photos are left out. Fit fields whose names contain “price” or “zip” are left out. The profile, age, and ZIP are not in that link. Whoever you send the link to can open that loadout. The app does not upload the link.</p>
+        <p>Share puts the loadout in the link’s hash on this device: the name, preset, slots, part builds, weight budget, and any hand-entered item name and fit notes. Photos are left out. Fit fields whose names contain “price” or “zip” are left out. The profile, age, and ZIP are not in that link. Whoever you send the link to can open that loadout. The app does not upload the link. Sharing a saved loadout makes a second kind of link. Its hash holds a version, the loadout name, catalog item ids, and quantities. The packing list is included only if Include notes is on. Item notes are left out of the link unless Include item notes is on. Checked packing lines are not in the link. Prices and photos are left out. Anyone with the link can read what it contains. Opening it shows a read-only loadout. Save a copy stores that loadout on the device that opened the link. The app does not upload that link either.</p>
         <p>A barcode scan uses the camera on this device and compares the code to the catalog stored here. A code that is not in that list shows no data. The picture from the camera is not sent by the app.</p>
         <h2>Other sites</h2>
         <p>Type is packaged with the app. These pages do not request a font file from another site.</p>
-        <section aria-label="Picture hosts"><p>Showing a product photo can request the picture from the host in its address. The catalog picture list uses these hosts:</p><ul class="host-list"><li>945industries.com</li><li>agilitegear.com</li><li>cdn.dam.salomon.com</li><li>cdn.olightstore.com</li><li>cdn.prod.website-files.com</li><li>cdn.shopify.com</li><li>cdn11.bigcommerce.com</li><li>clouddefensive.com</li><li>danieldefense.com</li><li>esseyepro.com</li><li>eu-images.contentstack.com</li><li>ferroconcepts.com</li><li>fnamerica.com</li><li>haleystrategic.com</li><li>i.lfi.media</li><li>infitacusa.com</li><li>inforcelights.com</li><li>magpul.com</li><li>modlite.com</li><li>premierbodyarmor.com</li><li>ravincrossbows.com</li><li>res.cloudinary.com</li><li>rockyboots.com</li><li>shaw-concepts.com</li><li>shop.teamwendy.com</li><li>springfieldarmory.b-cdn.net</li><li>tactical511.widen.net</li><li>vertx.com</li><li>waltherarms.com</li><li>www.511tactical.com</li><li>www.aeroprecisionusa.com</li><li>www.bellevilleboot.com</li><li>www.bluealphabelts.com</li><li>www.crosman.com</li><li>www.cryeprecision.com</li><li>www.federalpremium.com</li><li>www.garmonttactical.com</li><li>www.gatorz.com</li><li>www.goruck.com</li><li>www.hardheadveterans.com</li><li>www.mossberg.com</li><li>www.mysteryranch.com</li><li>www.outdoorresearch.com</li><li>www.speer.com</li><li>www.teamwendy.com</li><li>www.wileyx.com</li></ul></section>
+        <section aria-label="Picture hosts"><p>Showing a product photo can request the picture from the host in its address. The catalog picture list uses these hosts:</p><ul class="host-list"><li>945industries.com</li><li>adventuremedicalkits.com</li><li>agilitegear.com</li><li>cascadedesigns.com</li><li>cdn.dam.salomon.com</li><li>cdn.olightstore.com</li><li>cdn.prod.website-files.com</li><li>cdn.shopify.com</li><li>cdn11.bigcommerce.com</li><li>clouddefensive.com</li><li>condoroutdoor.com</li><li>danieldefense.com</li><li>darkangelmedical.com</li><li>doalloutdoors.com</li><li>esseyepro.com</li><li>eu-images.contentstack.com</li><li>ferroconcepts.com</li><li>fnamerica.com</li><li>grayl.com</li><li>haleystrategic.com</li><li>henryoutfitters.com</li><li>i.lfi.media</li><li>i0.wp.com</li><li>infitacusa.com</li><li>inforcelights.com</li><li>magpul.com</li><li>modlite.com</li><li>mymedic.com</li><li>premierbodyarmor.com</li><li>pulsarnv.com</li><li>ravincrossbows.com</li><li>res.cloudinary.com</li><li>rescue-essentials.com</li><li>rockyboots.com</li><li>safariland.com</li><li>savagebasecamp.com</li><li>shaw-concepts.com</li><li>shop.teamwendy.com</li><li>shopruger.s3.amazonaws.com</li><li>springfieldarmory.b-cdn.net</li><li>tacmedsolutions.com</li><li>tactical511.widen.net</li><li>tingleyrubber.com</li><li>vertx.com</li><li>waltherarms.com</li><li>www.511tactical.com</li><li>www.aeroprecisionusa.com</li><li>www.agmglobalvision.com</li><li>www.bellevilleboot.com</li><li>www.blackhawk.com</li><li>www.bluealphabelts.com</li><li>www.browning.com</li><li>www.bushnell.com</li><li>www.caldwellshooting.com</li><li>www.checkmatemagazines.com</li><li>www.crosman.com</li><li>www.cryeprecision.com</li><li>www.eotechinc.com</li><li>www.federalpremium.com</li><li>www.garmonttactical.com</li><li>www.gatorz.com</li><li>www.goruck.com</li><li>www.hardheadveterans.com</li><li>www.hydrapak.com</li><li>www.leupold.com</li><li>www.mossberg.com</li><li>www.mysteryranch.com</li><li>www.nvdevices.com</li><li>www.outdoorresearch.com</li><li>www.primos.com</li><li>www.sammedical.com</li><li>www.sightmark.com</li><li>www.speer.com</li><li>www.sportsmans.com</li><li>www.teamwendy.com</li><li>www.walkersgameear.com</li><li>www.wileyx.com</li></ul></section>
         <p>A buy link, a store page, or a maker page opens only when you choose it. In this build the price file’s links are on example.com, and the dollar amounts in the builder are example prices. Maker pages use the address stored on that catalog row. Some ammunition items can open ammoseek.com in a new tab after the same age check as the other ammunition links. The app does not fetch that site on its own.</p>
-        <h2>Cookies, analytics, and contact</h2>
-        <p>The app code does not set cookies. It does not include an analytics tag. A site you open from a link can set its own cookies. This app does not read those.</p>
+        <h2>Commission network and contact</h2>
+        <p>Every page loads a commission-network script from www.anrdoezrs.net. The commission network may record page views and may set identifiers. That script may also contact www.yceml.net, and it sends the page view to www.qksrv.net. A site you open from a link can set its own cookies. This app does not read those.</p>
         <p>Contact is the support address support@kitchecktactical.com. The form opens your email app. The message includes the kind of note, the app version, the loadout id, a reply address if you typed one, and the text you wrote. It is sent when you send the email.</p>
         <nav aria-label="Email support"><ul><li><a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></li></ul></nav>
         <nav aria-label="Read more"><ul><li><a href="../about/">About</a></li></ul></nav>
       </main>
       <footer class="site-footer">
-        <nav aria-label="Guides and policies"><a href="../about/">About</a><a href="./" aria-current="page">Privacy</a><a href="../guides/72-hour-bag/">72-hour bag</a><a href="../guides/truck-kit/">Truck kit</a><a href="../guides/range-bag/">Range bag</a></nav>
+        <nav aria-label="Guides and policies"><a href="../about/">About</a><a href="./" aria-current="page">Privacy</a><a href="../guides/72-hour-bag/">72-hour bag</a><a href="../guides/truck-kit/">Truck kit</a><a href="../guides/range-bag/">Range bag</a><a href="../guides/72-hour-civilian-kit/">72-hour civilian kit</a><a href="../guides/vehicle-get-home-bag/">Vehicle get-home bag</a></nav>
         <div class="rights">
-          <p>Product photos © their makers, shown to identify the product.</p>
-          <p>Brand names are trademarks of their owners. KitCheck Tactical isn't affiliated with or endorsed by them.</p>
+          <p>Product names and descriptions are used for identification only. All product images (if shown) are © their respective makers and displayed solely to identify the item.</p>
+          <p>Brand names are trademarks of their owners. KitCheck Tactical is not affiliated with, endorsed by, or sponsored by any of these brands.</p>
+          <p>We may earn a commission when you buy through links.</p>
           <p>Rights concerns: <a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></p>
           <p>© 2026 KitCheck Tactical</p>
         </div>
@@ -104,13 +105,16 @@
     </div>
     <script>
 (function () {
-  if (!('serviceWorker' in navigator)) return;
-  var href = document.documentElement.getAttribute('data-sw');
-  if (!href) return;
-  window.addEventListener('load', function () {
+  function register() {
+    if (!('serviceWorker' in navigator)) return;
+    var href = document.documentElement.getAttribute('data-sw');
+    if (!href) return;
     navigator.serviceWorker.register(new URL(href, document.baseURI).href);
-  });
+  }
+  if ('requestIdleCallback' in window) window.requestIdleCallback(register);
+  else window.addEventListener('load', register);
 })();
 </script>
+    <script src="https://www.anrdoezrs.net/am/101944738/include/joined/impressions/page/am.js"></script>
   </body>
 </html>

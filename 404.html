@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://kitchecktactical.com/og-image.png" />
     <link rel="manifest" href="https://kitchecktactical.com/manifest.webmanifest" />
     <link rel="icon" href="https://kitchecktactical.com/icons/icon-192.png" type="image/png" />
-    <link rel="stylesheet" href="./assets/index-D5KFmSs7.css" />
+    <link rel="stylesheet" href="./assets/index-D5bmVTWM.css" />
     <script>
 function legacyClientRedirect(pathname, search, hash) {
   var prefix = '/kitcheck-tactical-app';
@@ -82,13 +82,14 @@ if (next) location.replace(next);
         <h1>Page not found</h1>
         <p>That page wasn't found.</p>
         <p><a class="btn-primary" href="./">Back to the app</a></p>
-        <nav aria-label="Guides"><ul><li><a href="guides/72-hour-bag/">72-hour bag</a></li><li><a href="guides/truck-kit/">Truck kit</a></li><li><a href="guides/range-bag/">Range bag</a></li></ul></nav>
+        <nav aria-label="Guides"><ul><li><a href="guides/72-hour-bag/">72-hour bag</a></li><li><a href="guides/truck-kit/">Truck kit</a></li><li><a href="guides/range-bag/">Range bag</a></li><li><a href="guides/72-hour-civilian-kit/">72-hour civilian kit</a></li><li><a href="guides/vehicle-get-home-bag/">Vehicle get-home bag</a></li></ul></nav>
       </main>
       <footer class="site-footer">
-        <nav aria-label="Guides and policies"><a href="about/">About</a><a href="privacy/">Privacy</a><a href="guides/72-hour-bag/">72-hour bag</a><a href="guides/truck-kit/">Truck kit</a><a href="guides/range-bag/">Range bag</a></nav>
+        <nav aria-label="Guides and policies"><a href="about/">About</a><a href="privacy/">Privacy</a><a href="guides/72-hour-bag/">72-hour bag</a><a href="guides/truck-kit/">Truck kit</a><a href="guides/range-bag/">Range bag</a><a href="guides/72-hour-civilian-kit/">72-hour civilian kit</a><a href="guides/vehicle-get-home-bag/">Vehicle get-home bag</a></nav>
         <div class="rights">
-          <p>Product photos © their makers, shown to identify the product.</p>
-          <p>Brand names are trademarks of their owners. KitCheck Tactical isn't affiliated with or endorsed by them.</p>
+          <p>Product names and descriptions are used for identification only. All product images (if shown) are © their respective makers and displayed solely to identify the item.</p>
+          <p>Brand names are trademarks of their owners. KitCheck Tactical is not affiliated with, endorsed by, or sponsored by any of these brands.</p>
+          <p>We may earn a commission when you buy through links.</p>
           <p>Rights concerns: <a href="mailto:support@kitchecktactical.com">support@kitchecktactical.com</a></p>
           <p>© 2026 KitCheck Tactical</p>
         </div>
@@ -96,13 +97,16 @@ if (next) location.replace(next);
     </div>
     <script>
 (function () {
-  if (!('serviceWorker' in navigator)) return;
-  var href = document.documentElement.getAttribute('data-sw');
-  if (!href) return;
-  window.addEventListener('load', function () {
+  function register() {
+    if (!('serviceWorker' in navigator)) return;
+    var href = document.documentElement.getAttribute('data-sw');
+    if (!href) return;
     navigator.serviceWorker.register(new URL(href, document.baseURI).href);
-  });
+  }
+  if ('requestIdleCallback' in window) window.requestIdleCallback(register);
+  else window.addEventListener('load', register);
 })();
 </script>
+    <script src="https://www.anrdoezrs.net/am/101944738/include/joined/impressions/page/am.js"></script>
   </body>
 </html>
