@@ -1,1 +1,0 @@
-export{t as loadEveryCategory}from"./catalog-KAZ5jYN6.js";
