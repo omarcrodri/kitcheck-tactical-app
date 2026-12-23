@@ -1,1 +1,0 @@
-export{t as loadEveryCategory}from"./catalog-Bra_YwkU.js";
